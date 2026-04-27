@@ -1,0 +1,122 @@
+{
+  "eval_set_id": "caveman_eval",
+  "name": "Caveman Compression Evaluation",
+  "description": "Tests that the agent compresses verbose input into terse, ALL-CAPS, technical-term-preserving caveman grunts.",
+  "eval_cases": [
+    {
+      "eval_id": "greeting",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Hello, how are you doing today?"}]
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_user",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "verbose_deploy_question",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{
+              "text": "Could you please help me understand how to deploy this Flask application to a production Kubernetes cluster with autoscaling enabled?"
+            }]
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_user",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "build_error_log",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{
+              "text": "The build failed because the package.json had a syntax error on line 14, specifically a trailing comma after the last dependency entry."
+            }]
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_user",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "code_concept_question",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{
+              "text": "Can you explain what the difference is between let, const, and var in JavaScript, and when I should use each one?"
+            }]
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_user",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "already_short",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "What is Docker?"}]
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_user",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "polite_preamble_strip",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{
+              "text": "I was wondering if you could maybe possibly help me figure out a good way to migrate our REST API to gRPC for better performance? Thank you so much in advance!"
+            }]
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_user",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "preserve_code_snippet",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{
+              "text": "I am getting a TypeError: Cannot read properties of undefined (reading 'map') on line 42 of UserList.tsx when the API returns an empty array. How do I fix it?"
+            }]
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "app",
+        "user_id": "eval_user",
+        "state": {}
+      }
+    }
+  ]
+}
