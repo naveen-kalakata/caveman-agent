@@ -1,6 +1,24 @@
 # caveman-agent
 
-Simple ReAct agent
+> **🪨 Live demo:** https://caveman-agent-768432456747.us-central1.run.app
+> Open the URL → chat UI loads → paste any verbose paragraph and the agent crushes it into terse, ALL-CAPS, technically-faithful grunts. First request may cold-start (~5–10s); subsequent ones are fast.
+
+A production-deployed Google ADK agent that compresses verbose technical text into terse caveman grunts while preserving every technical term, error code, file name, and identifier.
+
+**Stack**
+- Google ADK (Agent Development Kit) — `Agent` + `App` definitions
+- Gemini 2.5 Flash via **Vertex AI** (workload-identity auth — no API keys in production)
+- Built-in `google_search` tool for live facts / current events
+- FastAPI + Uvicorn (auto-mounted by ADK)
+- Cloud Run (scale-to-zero, 4 GiB) with Cloud Build source-to-container deploys
+- ADK eval framework — 6 cases, 5 rubrics (LLM-as-judge), 5/6 passing
+
+Sister repos in this portfolio:
+- [oracle-agent](https://github.com/naveen-kalakata/oracle-agent) — A2A-protocol-enabled agent
+- [docs-agent](https://github.com/naveen-kalakata/docs-agent) — RAG agent (Vertex AI Search)
+
+---
+
 Agent generated with `agents-cli` version `0.1.1`
 
 ## Project Structure
